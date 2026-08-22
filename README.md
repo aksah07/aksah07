@@ -1,4 +1,4 @@
-<p align="center"> <img src="assets/banner.png" alt="Aksah AI Banner" width="100%" /> </p>
+<p align="center"> <img src="./banner.png" alt="Aksah AI Banner" width="100%" /> </p>
 
 👋 Hi, I'm Aksah
 
@@ -12,14 +12,13 @@
 
 > **Third-year Computer Engineering student exploring Artificial Intelligence, Machine Learning, RAG systems, and practical AI-powered applications.**
 
-* 🎓 Third-year **Computer Engineering student in Mumbai**
-* 🤖 Pursuing **Honours in Artificial Intelligence & Machine Learning**
-* 🧠 Curious about emerging technologies and developments in the field of AI
-* 🧩 Currently serving as the **Secretary of AIDL Club**
-* 📢 Previously served as **Joint Communications Head at AIDL**
-* 🏢 Currently working on an **AI-powered Research Gap Discovery project with ABB**
-* 🚆 Previously interned with **Western Railway**
-* 🛠️ Interested in understanding how AI systems move from an idea to a complete working application
+# 🧠 What I'm Up To
+
+- 🔬 Currently working with **ABB** on an **AI-powered Research Gap Discovery Assistant**, exploring RAG, semantic retrieval, vector databases, and research paper analysis.
+- 🎓 Pursuing my **Honours in Artificial Intelligence & Machine Learning** alongside my Computer Engineering degree.
+- 🏛️ Serving as the **Secretary of AIDL Club**, after previously working as the **Joint Communications Head**.
+- 🚆 Previously interned with **Western Railway**, where I worked on a QR-based employee ID card generation system.
+- 🌱 Interested in building intelligent applications and understanding how AI systems work beyond simply using models and APIs.
 
 ---
 
@@ -31,7 +30,7 @@
 
 ### 🤖 AI & Machine Learning
 
-Exploring how machine learning and AI techniques can be used to solve practical problems.
+Exploring machine learning techniques and how intelligent models can solve practical problems.
 
 `Machine Learning` · `Deep Learning` · `Data Analysis` · `Computer Vision`
 
@@ -41,9 +40,9 @@ Exploring how machine learning and AI techniques can be used to solve practical 
 
 ### 🔍 RAG & LLM Systems
 
-Understanding how modern AI applications retrieve, process, and reason over external knowledge.
+Learning how modern AI applications retrieve, process, and reason over external knowledge.
 
-`RAG` · `Embeddings` · `Vector Search` · `LLMs`
+`Embeddings` · `Vector Search` · `Hybrid Retrieval` · `LLMs`
 
 </td>
 </tr>
@@ -51,130 +50,79 @@ Understanding how modern AI applications retrieve, process, and reason over exte
 <tr>
 <td width="50%">
 
-### 📄 Research Intelligence
+### 🧠 Intelligent Systems
 
-Building systems capable of understanding, analyzing, and extracting insights from academic research.
+Interested in designing AI-powered applications that combine models, data, retrieval, and software systems.
 
-`Semantic Search` · `Hybrid Retrieval` · `Knowledge Discovery`
+`AI Applications` · `Knowledge Graphs` · `AI Agents` · `System Design`
 
 </td>
 
 <td width="50%">
 
-### 🧩 AI Engineering
+### 🌐 Full-Stack Development
 
-Learning how AI models and software systems work together to create usable applications.
+Building the software layer around AI systems, from interfaces and APIs to databases and deployment.
 
-`APIs` · `Data Pipelines` · `Vector Databases` · `System Design`
+`APIs` · `Backend` · `Databases` · `Frontend`
 
 </td>
 </tr>
 </table>
 
----
-
 # 🚀 Featured Work
 
-## 🔍 Research Gap Discovery Assistant
+<table>
+<tr>
 
-> **An AI-powered system being developed as part of an internship project with ABB to help students and researchers analyze academic papers, identify limitations, discover future research directions, and uncover potential research gaps.**
+<td width="33%" valign="top">
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" />
-  <img src="https://img.shields.io/badge/Sentence%20Transformers-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAG-111111?style=flat-square" />
-</p>
+### 🔬 Research Gap Discovery
 
-### ⚙️ System Pipeline
+An **AI-powered research assistant** being developed with **ABB** that analyzes academic papers to identify research gaps and recommend feasible project ideas.
 
-```text
-Research Papers
-      ↓
-PDF Processing
-      ↓
-Text & Structure Extraction
-      ↓
-Chunking
-      ↓
-Embeddings
-      ↓
-Vector Database
-      ↓
-Semantic Search + BM25
-      ↓
-Hybrid Retrieval
-      ↓
-LLM Analysis
-      ↓
-Research Gap Discovery
-      ↓
-Project Recommendations
-```
+<br>
 
-### 🧠 Areas I'm Working On
+`RAG` · `Hybrid Retrieval` · `Semantic Search`
 
-* 📄 Research paper parsing and structural extraction
-* ✂️ Intelligent text chunking
-* 🔢 Embedding generation
-* 🔎 Semantic search
-* ⚡ Hybrid retrieval
-* 🤖 Retrieval-Augmented Generation
-* 📊 Limitation and future-work extraction
-* 💡 Research gap identification
-* 🗺️ AI-powered project recommendations
+</td>
 
----
+<td width="33%" valign="top">
 
-## 🚆 Western Railway Internship
+### 🎓 College Connect
 
-> Worked on a **QR-based ID card generation system for Western Railway employees** as part of a full-stack internship project.
+A platform designed to **improve communication and connectivity within the college ecosystem**, bringing students and college activities together in one place.
 
-<p>
-  <img src="https://img.shields.io/badge/Full--Stack-Development-58A6FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/QR%20System-24292F?style=flat-square" />
-  <img src="https://img.shields.io/badge/Employee%20Management-6A5ACD?style=flat-square" />
-</p>
+<br>
 
-The project involved building a practical system for employee identification using:
+`Full Stack` · `Web Development` · `Databases`
 
-`Application Interface` → `Backend Logic` → `Data Management` → `QR-Based ID Generation`
+</td>
 
----
+<td width="33%" valign="top">
 
-## 🎓 College Connect
+### 🚆 QR-Based ID System
 
-> A project focused on improving connectivity and interaction within the college ecosystem.
+A **QR-based employee ID card generation and verification system** built during my internship with **Western Railway**.
 
-<p>
-  <img src="https://img.shields.io/badge/Software-Development-24292F?style=flat-square" />
-  <img src="https://img.shields.io/badge/Web-Application-58A6FF?style=flat-square" />
-</p>
+<br>
 
-A project that helped me better understand how complete applications are structured and how different components communicate.
+`Full Stack` · `QR Generation` · `Employee Management`
 
-```text
-User Interface
-      ↓
-Application Logic
-      ↓
-Backend Services
-      ↓
-Database
-```
+</td>
 
----
+</tr>
+</table>
 
 # 🛠️ Tech Stack
 
-### 💻 Languages
+### 💻 Core Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,kotlin" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,kotlin,html,css,react,nextjs,nodejs,express,fastapi,flask,tailwind" />
 </p>
 
-### 🤖 AI, ML & Data
+### 🤖 AI & Data
 
 <p>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
@@ -182,59 +130,24 @@ Database
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white" />
 </p>
 
-### 🌐 Application Development
+### 🗄️ Databases & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,fastapi,flask,tailwind" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
-</p>
-
-### 🗄️ Databases & Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase,sqlite,git,github,postman,vscode,azure,vercel,netlify" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-</p>
-
-### ☁️ Deployment & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=netlify,vercel,azure" />
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 </p>
 
-### 🔧 Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-</p>
-
----
 
 # 📊 GitHub Universe
 
@@ -244,57 +157,9 @@ Database
   <img width="48%" src="https://streak-stats.demolab.com/?user=aksah07&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aksah07&theme=tokyonight&hide_border=true&layout=compact" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aksah07&theme=tokyo-night&hide_border=true" />
-</p>
-
 ---
 
-# 🧩 Beyond Code
 
-<table>
-<tr>
-<td>
-
-### 🎓 Academics
-
-Computer Engineering student with an **Honours specialization in Artificial Intelligence & Machine Learning**.
-
-</td>
-
-<td>
-
-### 🧠 AI Journey
-
-Interested in understanding AI beyond APIs and exploring how intelligent systems are actually built.
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-### 🏢 Industry Exposure
-
-Currently working on an AI project with **ABB** and previously completed an internship with **Western Railway**.
-
-</td>
-
-<td>
-
-### 🧩 Community
-
-Currently serving as the **Secretary of AIDL Club**, after previously serving as **Joint Communications Head**.
-
-</td>
-</tr>
-</table>
-
----
 
 # 🎯 What I'm Working Towards
 
