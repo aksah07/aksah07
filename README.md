@@ -1,4 +1,4 @@
-<p align="center"> <img src="./banner.png" alt="Aksah AI Banner" width="100%" /> </p>
+<p align="center"> <img src="./new-banner.png" alt="AksahBanner" width="100%" /> </p>
 
 👋 Hi, I'm Aksah
 
