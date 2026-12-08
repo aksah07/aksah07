@@ -9,10 +9,10 @@
 
 > **Third-year Computer Engineering student exploring Artificial Intelligence, Machine Learning, RAG systems, and practical AI-powered applications.**
 
-- 🔬 Currently working with **ABB** on an **AI-powered Research Gap Discovery Assistant**, exploring RAG, semantic retrieval, vector databases, and research paper analysis.
-- 🎓 Pursuing my **Honours in Artificial Intelligence & Machine Learning** alongside my Computer Engineering degree.
-- 🏛️ Serving as the **Secretary of AIDL Club**, after previously working as the **Joint Communications Head**.
-- 🌱 Interested in building intelligent applications and understanding how AI systems work beyond simply using models and APIs.
+- Currently working with **ABB** on an **AI-powered Research Gap Discovery Assistant**, exploring RAG, semantic retrieval, vector databases, and research paper analysis.
+- Pursuing my **Honours in Artificial Intelligence & Machine Learning** alongside my Computer Engineering degree.
+- Serving as the **Secretary of AIDL Club**, after previously working as the **Joint Communications Head**.
+- Interested in building intelligent applications and understanding how AI systems work beyond simply using models and APIs.
 
 ---
 
@@ -63,13 +63,12 @@ A **QR-based employee ID card generation and verification system** built during 
 
 # 🛠️ Tech Stack
 
-### 💻 Core Development
-
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,kotlin,html,css,react,nextjs,nodejs,express,fastapi,flask,tailwind" />
 </p>
-
-### 🤖 AI & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase,sqlite,git,github,postman,vscode,vercel,netlify" />
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
@@ -79,12 +78,6 @@ A **QR-based employee ID card generation and verification system** built during 
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-</p>
-
-### 🗄️ Databases & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase,sqlite,git,github,postman,vscode,vercel,netlify" />
 </p>
 
 <p>
